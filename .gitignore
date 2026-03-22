@@ -1,0 +1,4 @@
+node_modules/
+config/secrets.json
+uploads/
+*.DS_Store

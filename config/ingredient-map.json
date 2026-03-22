@@ -1,0 +1,10 @@
+{
+  "_comment": "Maps recipe ingredient names to Whole Foods search terms when the name alone is ambiguous",
+  "chicken breast": "boneless skinless chicken breast",
+  "chicken thighs": "boneless skinless chicken thighs",
+  "ground beef": "365 organic ground beef 85/15",
+  "parmesan": "Parmigiano Reggiano",
+  "parm": "Parmigiano Reggiano",
+  "heavy cream": "organic heavy whipping cream",
+  "half and half": "365 organic half and half"
+}
