@@ -1,0 +1,172 @@
+[
+  {
+    "id": "a1b2c3d4-0001",
+    "name": "Sheet Pan Chicken Fajitas",
+    "servings": 4,
+    "tags": ["weeknight", "easy", "kid-friendly", "gluten-free"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "chicken breast", "qty": 1.5, "unit": "lbs", "category": "meat", "search_term": "boneless skinless chicken breast" },
+      { "name": "bell peppers", "qty": 3, "unit": "whole", "category": "produce", "search_term": "organic bell peppers" },
+      { "name": "yellow onion", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "olive oil", "qty": 2, "unit": "tbsp", "category": "pantry" },
+      { "name": "chili powder", "qty": 1, "unit": "tbsp", "category": "pantry" },
+      { "name": "cumin", "qty": 1, "unit": "tsp", "category": "pantry" },
+      { "name": "garlic powder", "qty": 0.5, "unit": "tsp", "category": "pantry" },
+      { "name": "flour tortillas", "qty": 8, "unit": "whole", "category": "bakery", "search_term": "365 flour tortillas" },
+      { "name": "lime", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "sour cream", "qty": 0.5, "unit": "cup", "category": "dairy" },
+      { "name": "shredded Mexican cheese", "qty": 1, "unit": "cup", "category": "dairy", "search_term": "365 shredded Mexican blend cheese" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0002",
+    "name": "One-Pot Pasta Bolognese",
+    "servings": 6,
+    "tags": ["weeknight", "kid-friendly", "comfort"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "ground beef", "qty": 1, "unit": "lbs", "category": "meat", "search_term": "365 organic ground beef 85/15" },
+      { "name": "sweet Italian sausage", "qty": 0.5, "unit": "lbs", "category": "meat" },
+      { "name": "yellow onion", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "garlic cloves", "qty": 4, "unit": "whole", "category": "produce" },
+      { "name": "carrots", "qty": 2, "unit": "whole", "category": "produce" },
+      { "name": "crushed tomatoes", "qty": 28, "unit": "oz", "category": "pantry", "search_term": "365 crushed tomatoes 28oz" },
+      { "name": "tomato paste", "qty": 2, "unit": "tbsp", "category": "pantry" },
+      { "name": "rigatoni", "qty": 1, "unit": "lbs", "category": "pantry", "search_term": "365 organic rigatoni" },
+      { "name": "parmesan cheese", "qty": 0.5, "unit": "cup", "category": "dairy", "search_term": "Parmigiano Reggiano" },
+      { "name": "fresh basil", "qty": 1, "unit": "bunch", "category": "produce" },
+      { "name": "olive oil", "qty": 2, "unit": "tbsp", "category": "pantry" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0003",
+    "name": "Teriyaki Salmon Bowls",
+    "servings": 4,
+    "tags": ["healthy", "weeknight", "pescatarian"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "salmon fillets", "qty": 1.5, "unit": "lbs", "category": "seafood", "search_term": "Atlantic salmon fillet" },
+      { "name": "soy sauce", "qty": 3, "unit": "tbsp", "category": "pantry" },
+      { "name": "honey", "qty": 2, "unit": "tbsp", "category": "pantry" },
+      { "name": "rice vinegar", "qty": 1, "unit": "tbsp", "category": "pantry" },
+      { "name": "sesame oil", "qty": 1, "unit": "tsp", "category": "pantry" },
+      { "name": "garlic cloves", "qty": 2, "unit": "whole", "category": "produce" },
+      { "name": "fresh ginger", "qty": 1, "unit": "inch", "category": "produce" },
+      { "name": "jasmine rice", "qty": 2, "unit": "cups", "category": "pantry" },
+      { "name": "broccoli", "qty": 2, "unit": "cups", "category": "produce" },
+      { "name": "edamame", "qty": 1, "unit": "cup", "category": "frozen", "search_term": "365 shelled edamame frozen" },
+      { "name": "avocado", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "sesame seeds", "qty": 1, "unit": "tbsp", "category": "pantry" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0004",
+    "name": "Tacos al Pastor",
+    "servings": 4,
+    "tags": ["weekend", "fun", "kid-friendly"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "pork shoulder", "qty": 2, "unit": "lbs", "category": "meat", "search_term": "boneless pork shoulder roast" },
+      { "name": "pineapple", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "chipotle peppers in adobo", "qty": 2, "unit": "whole", "category": "pantry", "search_term": "chipotle peppers in adobo sauce can" },
+      { "name": "garlic cloves", "qty": 3, "unit": "whole", "category": "produce" },
+      { "name": "cumin", "qty": 1, "unit": "tsp", "category": "pantry" },
+      { "name": "oregano", "qty": 0.5, "unit": "tsp", "category": "pantry" },
+      { "name": "corn tortillas", "qty": 12, "unit": "whole", "category": "bakery", "search_term": "365 organic corn tortillas" },
+      { "name": "white onion", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "cilantro", "qty": 1, "unit": "bunch", "category": "produce" },
+      { "name": "limes", "qty": 2, "unit": "whole", "category": "produce" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0005",
+    "name": "Chicken Parm",
+    "servings": 4,
+    "tags": ["kid-friendly", "comfort", "weekend"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "chicken breast", "qty": 2, "unit": "lbs", "category": "meat", "search_term": "boneless skinless chicken breast" },
+      { "name": "breadcrumbs", "qty": 1, "unit": "cup", "category": "pantry", "search_term": "365 Italian breadcrumbs" },
+      { "name": "parmesan cheese", "qty": 0.5, "unit": "cup", "category": "dairy", "search_term": "Parmigiano Reggiano" },
+      { "name": "eggs", "qty": 2, "unit": "whole", "category": "dairy", "search_term": "365 organic large eggs" },
+      { "name": "marinara sauce", "qty": 24, "unit": "oz", "category": "pantry", "search_term": "Rao's marinara sauce" },
+      { "name": "mozzarella cheese", "qty": 8, "unit": "oz", "category": "dairy", "search_term": "fresh mozzarella ball" },
+      { "name": "spaghetti", "qty": 1, "unit": "lbs", "category": "pantry", "search_term": "365 organic spaghetti" },
+      { "name": "fresh basil", "qty": 1, "unit": "bunch", "category": "produce" },
+      { "name": "olive oil", "qty": 3, "unit": "tbsp", "category": "pantry" },
+      { "name": "flour", "qty": 0.5, "unit": "cup", "category": "pantry" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0006",
+    "name": "Black Bean Quesadillas",
+    "servings": 4,
+    "tags": ["easy", "vegetarian", "kid-friendly", "weeknight", "15-min"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "black beans", "qty": 15, "unit": "oz", "category": "pantry", "search_term": "365 organic black beans canned" },
+      { "name": "shredded Mexican cheese", "qty": 2, "unit": "cups", "category": "dairy", "search_term": "365 shredded Mexican blend cheese" },
+      { "name": "flour tortillas", "qty": 8, "unit": "whole", "category": "bakery", "search_term": "365 flour tortillas large" },
+      { "name": "salsa", "qty": 0.5, "unit": "cup", "category": "pantry", "search_term": "365 organic medium salsa" },
+      { "name": "avocado", "qty": 2, "unit": "whole", "category": "produce" },
+      { "name": "sour cream", "qty": 0.5, "unit": "cup", "category": "dairy" },
+      { "name": "lime", "qty": 1, "unit": "whole", "category": "produce" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0007",
+    "name": "Spaghetti and Meatballs",
+    "servings": 6,
+    "tags": ["kid-friendly", "comfort", "weeknight"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "ground beef", "qty": 1, "unit": "lbs", "category": "meat", "search_term": "365 organic ground beef 85/15" },
+      { "name": "ground pork", "qty": 0.5, "unit": "lbs", "category": "meat" },
+      { "name": "breadcrumbs", "qty": 0.5, "unit": "cup", "category": "pantry" },
+      { "name": "egg", "qty": 1, "unit": "whole", "category": "dairy" },
+      { "name": "parmesan cheese", "qty": 0.5, "unit": "cup", "category": "dairy", "search_term": "Parmigiano Reggiano" },
+      { "name": "garlic cloves", "qty": 3, "unit": "whole", "category": "produce" },
+      { "name": "marinara sauce", "qty": 48, "unit": "oz", "category": "pantry", "search_term": "Rao's marinara sauce" },
+      { "name": "spaghetti", "qty": 1, "unit": "lbs", "category": "pantry", "search_term": "365 organic spaghetti" },
+      { "name": "fresh basil", "qty": 1, "unit": "bunch", "category": "produce" },
+      { "name": "olive oil", "qty": 2, "unit": "tbsp", "category": "pantry" }
+    ]
+  },
+  {
+    "id": "a1b2c3d4-0008",
+    "name": "Stir-Fry Chicken and Vegetables",
+    "servings": 4,
+    "tags": ["healthy", "weeknight", "easy", "gluten-free"],
+    "source": "starter",
+    "addedDate": "2026-03-22",
+    "lastOrdered": null,
+    "ingredients": [
+      { "name": "chicken thighs", "qty": 1.5, "unit": "lbs", "category": "meat", "search_term": "boneless skinless chicken thighs" },
+      { "name": "broccoli", "qty": 2, "unit": "cups", "category": "produce" },
+      { "name": "snap peas", "qty": 1, "unit": "cup", "category": "produce", "search_term": "sugar snap peas" },
+      { "name": "red bell pepper", "qty": 1, "unit": "whole", "category": "produce" },
+      { "name": "soy sauce", "qty": 3, "unit": "tbsp", "category": "pantry" },
+      { "name": "honey", "qty": 1, "unit": "tbsp", "category": "pantry" },
+      { "name": "cornstarch", "qty": 1, "unit": "tbsp", "category": "pantry" },
+      { "name": "garlic cloves", "qty": 3, "unit": "whole", "category": "produce" },
+      { "name": "fresh ginger", "qty": 1, "unit": "inch", "category": "produce" },
+      { "name": "jasmine rice", "qty": 2, "unit": "cups", "category": "pantry" },
+      { "name": "sesame oil", "qty": 1, "unit": "tbsp", "category": "pantry" }
+    ]
+  }
+]
